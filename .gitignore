@@ -1,0 +1,7 @@
+# Personal outreach templates (kept local, not published to the public repo)
+outreach.md
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
