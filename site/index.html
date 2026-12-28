@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Reference Mess — Open-Source Student Meals for India</title>
+  <meta name="description" content="A founding builder collective of ~20 co-creators designing an open-source Reference Mess model for affordable, nutritious, scalable school and college meals in India." />
+  <meta property="og:url" content="https://raghavsubramanian.github.io/reference-mess/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Reference Mess — Open-Source Student Meals for India" />
+  <meta property="og:description" content="Healthy food is easy. Cheap food is easy. Making both work at a scale of crores is a hard systems problem. Join the first ~20 builders." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="The Reference Mess — Open-Source Student Meals for India" />
+  <meta name="twitter:description" content="Building an open-source blueprint for affordable, nutritious, scalable school and college meals in India." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23B84A27'/%3E%3Cpath d='M7 16h18a9 9 0 0 1-18 0Z' fill='%23FBF8F3'/%3E%3Crect x='11' y='24' width='10' height='2' rx='1' fill='%23FBF8F3'/%3E%3Cpath d='M12 12c0-2 2-2 2-4M17 12c0-2 2-2 2-4' stroke='%23FBF8F3' stroke-width='1.8' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="The Reference Mess home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="currentColor" class="brand-bg" />
+          <path d="M7.5 16.5h17a8.5 8.5 0 0 1-17 0Z" fill="#FBF8F3" />
+          <rect x="11.5" y="24" width="9" height="1.9" rx="0.95" fill="#FBF8F3" />
+          <path d="M12.5 12.6c0-1.9 1.7-1.9 1.7-3.8M17.8 12.6c0-1.9 1.7-1.9 1.7-3.8" stroke="#FBF8F3" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">The Reference Mess</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#problem">Problem</a>
+        <a href="#model">What We Build</a>
+        <a href="#landscape">What Exists</a>
+        <a href="#tracks">Tracks</a>
+        <a href="#plan">Plan</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#join" class="btn btn-primary btn-sm">Join the ~20</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#problem">Problem</a>
+      <a href="#model">What We Build</a>
+      <a href="#landscape">What Exists</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#plan">Plan</a>
+      <a href="#join" class="btn btn-primary btn-full">Join the founding ~20</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="mono-pill">DAY 0 · OPEN-SOURCE COLLECTIVE</span>
+            <span class="mono-label">INDIA · SCHOOLS &amp; COLLEGES</span>
+          </div>
+          <h1>A forkable blueprint for affordable, nutritious student meals at scale.</h1>
+          <p class="hero-lead">
+            Across India, crores of students spend their most demanding years eating meals that fail them quietly. We’re gathering ~20 builders to co-create an open-source <strong>Reference Mess Model</strong>—so nobody trying to fix this starts from an empty whiteboard.
+          </p>
+          <div class="hero-cta">
+            <a href="#join" class="btn btn-primary">Join the founding ~20</a>
+            <a href="#problem" class="btn btn-secondary">Read the manifesto</a>
+          </div>
+          <p class="hero-note">
+            Online first while we form the group. Offline weekend working sessions begin once ~20 aligned builders lock a shared goal.
+          </p>
+        </div>
+
+        <aside class="ledger-card" aria-label="Reference Mess snapshot">
+          <div class="ledger-head">
+            <span class="mono-label">SPEC SHEET · v0.0</span>
+            <span class="status-dot">In Formation</span>
+          </div>
+          <div class="ledger-equation">
+            <span class="eq-label">DESIGN OBJECTIVE</span>
+            <p>
+              Minimize honest <strong>₹ / person / meal</strong><br />
+              without compromising <strong>nutrition</strong>, <strong>variety</strong>, <strong>taste</strong>, or <strong>safety</strong>.
+            </p>
+          </div>
+          <dl class="ledger-rows">
+            <div>
+              <dt>Target Cohort</dt>
+              <dd>~20 founding builders</dd>
+            </div>
+            <div>
+              <dt>Scope</dt>
+              <dd>Umbrella (Schools &amp; Colleges)</dd>
+            </div>
+            <div>
+              <dt>Anchor Scenario</dt>
+              <dd>Decided together by cohort</dd>
+            </div>
+            <div>
+              <dt>Menu Philosophy</dt>
+              <dd>Regionally flexible &amp; forkable</dd>
+            </div>
+            <div>
+              <dt>Output</dt>
+              <dd>Open-source knowledge base</dd>
+            </div>
+            <div>
+              <dt>Funding Structure</dt>
+              <dd>Solved after true cost is clear</dd>
+            </div>
+          </dl>
+          <div class="ledger-foot">
+            <span class="mono-label">No ideology · No fluff · Show your grams &amp; ₹</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- THE PROBLEM -->
+    <section class="section section-alt" id="problem">
+      <div class="container">
+        <div class="section-intro">
+          <span class="mono-section">01 / THE PROBLEM</span>
+          <h2>Three sentences that define the constraint.</h2>
+        </div>
+
+        <div class="triad">
+          <div class="triad-item">
+            <span class="triad-num">01</span>
+            <p>Healthy food is easy.</p>
+          </div>
+          <div class="triad-item">
+            <span class="triad-num">02</span>
+            <p>Cheap food is easy.</p>
+          </div>
+          <div class="triad-item triad-item-accent">
+            <span class="triad-num">03</span>
+            <p>Food that is affordable, nutritious, varied, safe, tasty, <em>and</em> cookable at a scale of crores is a hard systems problem.</p>
+          </div>
+        </div>
+
+        <div class="arena-grid">
+          <article class="card arena-card">
+            <span class="mono-label tag-green">ARENA A · SCHOOLS</span>
+            <h3>Existing schemes, tight ceilings</h3>
+            <p>
+              Public schools already have massive feeding infrastructure through PM POSHAN. The recurring failures are tight per-meal budgets, calorie-heavy/protein-poor plates, leakage, hygiene drift, and friction over regional menu choices. Affordable private schools often have no meal system at all—pushing kids toward ultra-processed canteen snacks.
+            </p>
+          </article>
+
+          <article class="card arena-card">
+            <span class="mono-label tag-brick">ARENA B · COLLEGES &amp; HOSTELS</span>
+            <h3>No universal safety net</h3>
+            <p>
+              Millions of higher-education and coaching-hub students depend on poorly regulated hostel messes, local tiffin services, or instant food. The reality is repetitive, carb-heavy, low-protein meals, opaque kitchen hygiene, and zero nutritional transparency—while healthier alternatives quickly break a student budget.
+            </p>
+          </article>
+        </div>
+
+        <p class="closing-line">
+          Today, anyone trying to fix a mess—a student committee, administrator, NGO, caterer, or founder—starts from an empty whiteboard. Good insights stay buried in anecdotes, debates, or private spreadsheets.
+        </p>
+      </div>
+    </section>
+
+    <!-- WHAT WE'RE BUILDING -->
+    <section class="section" id="model">
+      <div class="container">
+        <div class="section-intro">
+          <span class="mono-section">02 / WHAT WE’RE BUILDING</span>
+          <h2>An open-source Reference Mess Model—not another discussion group.</h2>
+          <p class="section-lead">
+            A practical, versioned baseline that anyone can inspect, cost-check, localize, and fork. Our work centers on four concrete questions:
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar">
+            <span class="mono-num">Q1</span>
+            <h3>What is the true, optimized ₹/meal cost?</h3>
+            <p>
+              Counting <em>everything</em>—raw ingredients, yield loss, wastage, fuel, labor, kitchen overheads, and food safety—not just convenient grocery math. We lock down the real cost of good food first; who pays for it (students, institutions, states, CSR, or hybrids) comes next.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="mono-num">Q2</span>
+            <h3>How do we keep nutrition without palate fatigue?</h3>
+            <p>
+              A healthy plan fails at scale when people stop eating it. The baseline must be <strong>regionally flexible</strong>, culturally respectful, and built around rotating menus—not a single rigid diet forced across India.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="mono-num">Q3</span>
+            <h3>How does it actually cook and hold up at scale?</h3>
+            <p>
+              Recipes, batch prep, equipment lists, procurement buffers, and hygiene/anti-leakage audits. If a meal can’t survive a real kitchen, a real supply chain, and a real tender, it isn’t finished.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="mono-num">Q4</span>
+            <h3>How do we make it open and forkable?</h3>
+            <p>
+              Every menu card, assumption, cost table, trade-off memo, and field audit lives in one public knowledge base. Local operators and future batches don’t have to re-learn everything from scratch.
+            </p>
+          </article>
+        </div>
+
+        <!-- Operating norms -->
+        <div class="norms-strip" id="norms">
+          <div class="norms-head">
+            <span class="mono-label">HOW WE WORK</span>
+            <h3>Signal over noise.</h3>
+          </div>
+          <div class="norms-grid">
+            <div>
+              <strong>Show your numbers</strong>
+              <p>Grams per person, ₹ per meal, city, season, and clear labels separating <em>measured data</em> from <em>estimates</em>.</p>
+            </div>
+            <div>
+              <strong>Critique the model, not ideology</strong>
+              <p>Debates (veg vs. egg, central vs. on-site, whole foods vs. fortification) end in documented trade-offs, not circular threads.</p>
+            </div>
+            <div>
+              <strong>Keep it forkable</strong>
+              <p>No single meal fits all of India. Build one clean baseline so regional branches stay easy to adapt.</p>
+            </div>
+            <div>
+              <strong>Start honest</strong>
+              <p>This is Day 0. No fixed legal entity or business model yet—the immediate goal is shared, usable public knowledge.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXISTING SOLUTIONS & GAP -->
+    <section class="section section-alt" id="landscape">
+      <div class="container">
+        <div class="section-intro">
+          <span class="mono-section">03 / WHAT ALREADY EXISTS</span>
+          <h2>Strong pieces exist. The middle layer doesn’t.</h2>
+          <p class="section-lead">
+            Before reinventing anything, we mapped existing models across India and globally. Here is what works, what it costs, and where the gap sits.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter existing solutions by category">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="schools">Schools</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="public">Public Kitchens</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="colleges">Colleges</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="tools">Data &amp; Global</button>
+        </div>
+
+        <div class="landscape-grid" id="landscape-grid">
+          <article class="l-card" data-category="schools">
+            <div class="l-top">
+              <span class="mono-label tag-green">Schools · Mega Kitchen</span>
+              <span class="l-cost">₹14–₹18 / meal*</span>
+            </div>
+            <h3>Akshaya Patra &amp; Annamrita</h3>
+            <p class="l-how">Mechanized centralized kitchens on PM POSHAN (steam cauldrons, automated roti lines, routed fleets).</p>
+            <p class="l-gap"><strong>Gap:</strong> Bridges costs above govt norms via CSR; ~20% logistics share; rigid veg-only menus in parts of the network; blueprints aren’t open-source.</p>
+          </article>
+
+          <article class="l-card" data-category="schools">
+            <div class="l-top">
+              <span class="mono-label tag-green">Schools · Decentralized SHG</span>
+              <span class="l-cost">State-funded</span>
+            </div>
+            <h3>Mission Shakti, Kudumbashree &amp; TN Breakfast</h3>
+            <p class="l-how">Women’s self-help groups cook fresh, local meals incorporating millets, dalma, eggs (where mandated), and regional staples.</p>
+            <p class="l-gap"><strong>Gap:</strong> Strong local resilience and livelihoods, but standardizing nutrition, hygiene, and portions across thousands of small units is hard.</p>
+          </article>
+
+          <article class="l-card" data-category="public">
+            <div class="l-top">
+              <span class="mono-label tag-neutral">Public Kitchens</span>
+              <span class="l-cost">₹1–₹10 price · ₹20–₹57 real*</span>
+            </div>
+            <h3>Amma, Indira, Shiv Bhojan &amp; Aahar</h3>
+            <p class="l-how">Heavily subsidized municipal/state canteens keeping sticker prices between ₹1 and ₹10 using PDS grain, grants, or CSR.</p>
+            <p class="l-gap"><strong>Gap:</strong> Never confuse sticker price with true cost. Fixed caps + inflation expose kitchens to payment delays, political shifts, and quality decay.</p>
+          </article>
+
+          <article class="l-card" data-category="colleges">
+            <div class="l-top">
+              <span class="mono-label tag-brick">Colleges · Cooperative</span>
+              <span class="l-cost">₹30–₹50 / meal*</span>
+            </div>
+            <h3>Student-Run Messes (IITs, IISc, BITS)</h3>
+            <p class="l-how">No-profit, no-loss committees controlling procurement or auditing contracted caterers (roughly ₹3,000–₹5,500/month).</p>
+            <p class="l-gap"><strong>Gap:</strong> <em>Institutional amnesia.</em> Playbooks walk out the door every time a batch graduates; student burnout and palate factionalism push diners to delivery apps.</p>
+          </article>
+
+          <article class="l-card" data-category="colleges">
+            <div class="l-top">
+              <span class="mono-label tag-brick">Colleges · Corporate</span>
+              <span class="l-cost">Commercial margin</span>
+            </div>
+            <h3>Sodexo, Elior, Nekta &amp; Mid-Tier Caterers</h3>
+            <p class="l-how">Automated kitchens, strict FSSAI protocols, cycle-menu software, and digital feedback aimed at residential campuses.</p>
+            <p class="l-gap"><strong>Gap:</strong> Oriented toward better-funded campuses; recipes, vendor pricing, and true cost engineering remain proprietary and closed.</p>
+          </article>
+
+          <article class="l-card" data-category="tools">
+            <div class="l-top">
+              <span class="mono-label tag-green">Open Data &amp; Math</span>
+              <span class="l-cost">Already built</span>
+            </div>
+            <h3>ICMR-NIN IFCT 2017, WFP FNG &amp; FSSAI</h3>
+            <p class="l-how">528 Indian foods (151 nutrient components), linear-programming diet optimizers (FOP / DOT), and Eat Right Campus standards.</p>
+            <p class="l-gap"><strong>Gap:</strong> Outputs abstract lowest-cost food baskets—not tasty, rotating 14–30 day recipes with fuel, labor, waste, and kitchen SOPs.</p>
+          </article>
+
+          <article class="l-card l-card-wide" data-category="tools">
+            <div class="l-top">
+              <span class="mono-label tag-neutral">Global Benchmarks</span>
+              <span class="l-cost">Design patterns to borrow</span>
+            </div>
+            <div class="global-strip">
+              <div><strong>Japan (<em>Kyūshoku</em>)</strong><span>State pays labor &amp; infra; parents pay ingredients (with waivers). Students serve &amp; clean.</span></div>
+              <div><strong>Brazil (<em>PNAE</em>)</strong><span>Mandatory ≥30% procurement from smallholder/family farms drives fresh regional menus.</span></div>
+              <div><strong>Finland</strong><span>Universal free lunch since 1948; zero stigma, simple balanced plate model.</span></div>
+              <div><strong>South Korea</strong><span>Regional aggregation hubs link eco-farms directly to modern school kitchens.</span></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="footnote">
+          *Cost figures reflect publicly reported norms, estimates, and historical figures (e.g., PM POSHAN cooking-cost norms of ₹6.78–₹10.17/meal effective May 2025, rising to ~₹12.13–₹17.62 including grains and transport; urban canteen actuals reported between ₹20+ and ~₹57). Exact unit economics vary widely by state, season, and scale.
+        </p>
+
+        <!-- Missing Layer Callout -->
+        <div class="missing-layer">
+          <div class="missing-title">
+            <span class="mono-label">THE MISSING LAYER</span>
+            <h3>Three camps hold different pieces. Nobody has stitched them together in the open.</h3>
+          </div>
+          <div class="missing-flow" aria-label="How the Reference Mess bridges existing gaps">
+            <div class="mf-box">
+              <strong>NGOs &amp; Caterers</strong>
+              <span>Know how to cook at scale — <em>but blueprints are closed</em></span>
+            </div>
+            <div class="mf-plus">+</div>
+            <div class="mf-box">
+              <strong>NIN / WFP / Researchers</strong>
+              <span>Optimize nutrient cost — <em>but stop at raw baskets</em></span>
+            </div>
+            <div class="mf-plus">+</div>
+            <div class="mf-box">
+              <strong>Student Co-op Messes</strong>
+              <span>Prove self-funded ops — <em>but lose memory every batch</em></span>
+            </div>
+            <div class="mf-arrow">→</div>
+            <div class="mf-box mf-box-target">
+              <strong>The Reference Mess</strong>
+              <span>IFCT math + mandi &amp; kitchen overheads + rotating SOP menus + anti-leakage audits.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 BUILDER TRACKS -->
+    <section class="section" id="tracks">
+      <div class="container">
+        <div class="section-intro">
+          <span class="mono-section">04 / WHO WE’RE LOOKING FOR</span>
+          <h2>Six tracks. Concrete artifacts, not endless chat.</h2>
+          <p class="section-lead">
+            You don’t need all the answers or 20 hours a week. Pick the craft or ground truth you can actually sharpen.
+          </p>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="track-card">
+            <span class="mono-num">01</span>
+            <h3>Nutrition &amp; Formulation</h3>
+            <p class="track-who">Dietitians, nutrition students, doctors, food scientists</p>
+            <p class="track-work">Macro/micro targets by age group, affordable protein/iron/B12/fiber combos, whole-food vs. fortification trade-offs.</p>
+          </article>
+
+          <article class="track-card">
+            <span class="mono-num">02</span>
+            <h3>Culinary &amp; Variety</h3>
+            <p class="track-who">Institutional cooks, mess managers, caterers, chefs</p>
+            <p class="track-work">Scalable recipe cards, 14/30-day regional rotating menus, prep-time cuts, and anti-fatigue taste testing.</p>
+          </article>
+
+          <article class="track-card">
+            <span class="mono-num">03</span>
+            <h3>Costing &amp; Procurement</h3>
+            <p class="track-who">Supply-chain, agri/FPO insiders, finance &amp; econ minds</p>
+            <p class="track-work">Date-stamped mandi prices, seasonal buffers, yield/waste math, fuel + labor + overhead unit economics.</p>
+          </article>
+
+          <article class="track-card">
+            <span class="mono-num">04</span>
+            <h3>Scale &amp; Kitchen Engineering</h3>
+            <p class="track-who">Mechanical, industrial &amp; process engineers, kitchen planners</p>
+            <p class="track-work">Equipment specs for 100 / 500 / 2,000+ meals, fuel efficiency, batch flow, layout, and storage/cold chain.</p>
+          </article>
+
+          <article class="track-card">
+            <span class="mono-num">05</span>
+            <h3>Quality, Safety &amp; Governance</h3>
+            <p class="track-who">FSSAI / QA specialists, auditors, policy &amp; ops thinkers</p>
+            <p class="track-work">Simple anti-leakage checks (portion weight, oil reuse, protein dilution), hygiene checklists, feedback loops.</p>
+          </article>
+
+          <article class="track-card">
+            <span class="mono-num">06</span>
+            <h3>Ground-Truth Data &amp; Pilots</h3>
+            <p class="track-who">College students, parents, teachers, hostel reps</p>
+            <p class="track-work">Real menus, real bills, photos, plate-waste observations, and eventually testing changes in live kitchens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE PLAN -->
+    <section class="section section-alt" id="plan">
+      <div class="container">
+        <div class="section-intro">
+          <span class="mono-section">05 / THE PLAN RIGHT NOW</span>
+          <h2>Small, deliberate, and built to respect your weekend.</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-item tl-active">
+            <div class="tl-badge">Step 1 · Now</div>
+            <h3>Gather ~20 aligned builders</h3>
+            <p>A tight, multidisciplinary founding circle—mixing nutrition, real bulk cooking, costing, engineering, QA, and campus insiders.</p>
+          </li>
+          <li class="tl-item">
+            <div class="tl-badge">Step 2 · Alignment</div>
+            <h3>Lock one concrete anchor scenario</h3>
+            <p>Agree together on a single starting benchmark (e.g., mess scale, meal type, reference city) so every hour goes into real constraints instead of abstract debate.</p>
+          </li>
+          <li class="tl-item">
+            <div class="tl-badge">Step 3 · Execution</div>
+            <h3>Start offline weekend working sessions</h3>
+            <p>Focused weekend sprints backed by an open knowledge base where every session ships a specific artifact—no aimless networking, no wasted weekends.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- JOIN / CTA -->
+    <section class="section section-join" id="join">
+      <div class="container join-grid">
+        <div class="join-copy">
+          <span class="mono-section mono-light">06 / JOIN THE FOUNDING COHORT</span>
+          <h2>Help build the first version instead of starting another thread.</h2>
+          <p>
+            If this problem keeps bugging you—and you want to help make an honest, open-source model real—drop a short note. Keeping it lightweight while we assemble the first ~20.
+          </p>
+          <div class="join-meta">
+            <span><strong>Commitment:</strong> Light &amp; async until we pick a shared goal</span>
+            <span><strong>Status:</strong> Day 0 · Open to all Indian cities</span>
+          </div>
+          <div class="share-row">
+            <button type="button" class="btn btn-outline-light btn-sm" id="copy-link-btn">Copy page link to share</button>
+            <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="join-panel" id="join-panel">
+          <!-- When SITE_CONFIG.formUrl is set, this shows a direct primary button to the form.
+               When blank (default out of the box), the inline 4-field form prepares a ready-to-send intro. -->
+          <div id="external-form-box" hidden>
+            <span class="mono-label">FOUNDING INTAKE · ~60 SECONDS</span>
+            <h3>Tell us where you’d plug in</h3>
+            <p>Four quick questions: your city, the 1–2 tracks that pull you most, and one thing you want the Reference Mess to get right.</p>
+            <a id="external-form-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+              Open Founding Builder Form →
+            </a>
+          </div>
+
+          <form id="interest-form" novalidate>
+            <div class="form-head">
+              <span class="mono-label">QUICK INTRO · ~60 SECONDS</span>
+              <h3>I’m interested in building</h3>
+            </div>
+
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" placeholder="Your name" required />
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-city">City</label>
+                <input id="f-city" name="city" type="text" placeholder="e.g. Bengaluru, Pune" required />
+              </div>
+              <div class="field">
+                <label for="f-contact">Email or WhatsApp</label>
+                <input id="f-contact" name="contact" type="text" placeholder="Best way to reach you" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-track">Primary track</label>
+              <select id="f-track" name="track" required>
+                <option value="">Choose one area...</option>
+                <option>Nutrition &amp; Formulation</option>
+                <option>Culinary, Recipes &amp; Variety</option>
+                <option>Costing, Supply Chain &amp; Procurement</option>
+                <option>Scale &amp; Kitchen Engineering</option>
+                <option>Quality, Safety &amp; Governance</option>
+                <option>Ground-Truth Mess Data &amp; Field Pilots</option>
+                <option>Generalist / Still figuring it out</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="f-note">One thing the first version must get right <span class="opt">(optional)</span></label>
+              <textarea id="f-note" name="note" rows="3" placeholder="A blind spot you’ve seen, a real mess insight, or a question you want answered..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">Generate intro reply</button>
+
+            <div class="form-result" id="form-result" hidden aria-live="polite">
+              <p class="result-title">Ready to send:</p>
+              <pre id="result-text"></pre>
+              <div class="result-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="copy-reply-btn">Copy message</button>
+                <a class="btn btn-primary btn-sm" id="whatsapp-reply-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Send on WhatsApp</a>
+                <a class="btn btn-primary btn-sm" id="email-reply-link" href="#" hidden>Open in Email</a>
+              </div>
+              <p class="result-hint" id="result-hint">
+                Copy and paste this straight into your reply/DM to the person who shared this page.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>The Reference Mess</strong>
+        <p>Open-source collective for affordable, nutritious, scalable student meals in India · Docs: CC BY-SA 4.0 · Site: MIT.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/raghavsubramanian/reference-mess" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#problem">Problem</a>
+        <a href="#landscape">Landscape</a>
+        <a href="#tracks">Tracks</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
