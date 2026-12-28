@@ -17,6 +17,36 @@ const SITE_CONFIG = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Theme toggle (persists preference; respects system preference on first visit)
+  const themeToggle = document.getElementById("theme-toggle");
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+  const applyTheme = (theme) => {
+    document.documentElement.setAttribute("data-theme", theme);
+    if (themeMeta) {
+      themeMeta.setAttribute("content", theme === "dark" ? "#131614" : "#FBF8F3");
+    }
+    if (themeToggle) {
+      const isDark = theme === "dark";
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+      themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+      themeToggle.setAttribute("title", isDark ? "Switch to light mode" : "Switch to dark mode");
+    }
+  };
+
+  const initialTheme = document.documentElement.getAttribute("data-theme") || "light";
+  applyTheme(initialTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+      try {
+        localStorage.setItem("rm-theme", next);
+      } catch {}
+    });
+  }
+
   // Mobile menu toggle
   const menuBtn = document.querySelector(".menu-toggle");
   const mobileNav = document.getElementById("mobile-nav");
