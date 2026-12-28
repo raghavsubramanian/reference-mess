@@ -1,0 +1,17 @@
+Dual Licensing for The Reference Mess
+=====================================
+
+Unless otherwise stated in a specific file or subdirectory, this repository
+is dual-licensed as follows:
+
+1. Documentation, manifests, research notes, menus, recipes, and datasets
+   (e.g., `*.md`, future `data/`, `menus/`, `sops/`):
+   Licensed under Creative Commons Attribution-ShareAlike 4.0 International
+   (CC BY-SA 4.0). See `LICENSE-DOCS` and:
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+2. Source code, website files, calculators, and automation scripts
+   (e.g., `site/`, `.github/`, future scripts/tools):
+   Licensed under the MIT License. See `LICENSE-CODE`.
+
+Copyright (c) 2026 The Reference Mess Contributors
